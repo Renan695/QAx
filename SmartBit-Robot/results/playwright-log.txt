@@ -1,0 +1,42 @@
+{"level":30,"time":"2026-03-09T03:07:18.274Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Listening on 127.0.0.1:53169"}
+{"level":30,"time":"2026-03-09T03:07:18.340Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-03-09T03:07:18.531Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Adding browser to stack: chromium, version: 145.0.7632.6"}
+{"level":30,"time":"2026-03-09T03:07:18.532Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-03-09T03:07:18.532Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-03-09T03:07:18.535Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-03-09T03:07:18.536Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@106cf2d49cf3b389890503b0bcdfcd63\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=a5fb9488-6d28-4a93-9bbd-3de1f22ed203\"}"}
+{"level":30,"time":"2026-03-09T03:07:18.545Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Setting default timeout for context context=67118c33-2280-4a56-9bd2-44a3958e282a to 10000"}
+{"level":30,"time":"2026-03-09T03:07:18.545Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Changed active context: context=67118c33-2280-4a56-9bd2-44a3958e282a"}
+{"level":30,"time":"2026-03-09T03:07:18.685Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Video path: undefined"}
+{"level":30,"time":"2026-03-09T03:07:18.685Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Changed active page"}
+{"level":30,"time":"2026-03-09T03:07:19.080Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method newPage"}
+{"level":30,"time":"2026-03-09T03:07:19.082Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-09T03:07:19.083Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Strict mode is enabled, find Locator with id=name in page."}
+{"level":30,"time":"2026-03-09T03:07:19.114Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-09T03:07:19.117Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-09T03:07:19.118Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Strict mode is enabled, find Locator with id=email in page."}
+{"level":30,"time":"2026-03-09T03:07:19.130Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-09T03:07:19.133Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-03-09T03:07:19.133Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Strict mode is enabled, find Locator with id=document in page."}
+{"level":30,"time":"2026-03-09T03:07:19.142Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method fillText"}
+{"level":30,"time":"2026-03-09T03:07:19.144Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method click"}
+{"level":30,"time":"2026-03-09T03:07:19.145Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Strict mode is enabled, find Locator with css=button >> text=Cadastrar in page."}
+{"level":30,"time":"2026-03-09T03:07:19.182Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method click"}
+{"level":30,"time":"2026-03-09T03:07:29.187Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.189Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.190Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.192Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.193Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.194Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.195Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.196Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.197Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Changed active context: context=67118c33-2280-4a56-9bd2-44a3958e282a"}
+{"level":30,"time":"2026-03-09T03:07:29.197Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Changing current active page: page=8da88b6f-3df3-45d4-92ba-6fb27a2cba65"}
+{"level":30,"time":"2026-03-09T03:07:29.197Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Changed active page"}
+{"level":30,"time":"2026-03-09T03:07:29.200Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-03-09T03:07:29.220Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Removed page=ca0ca9e5-ffdf-497b-beee-38ed6a7c673c from context=67118c33-2280-4a56-9bd2-44a3958e282a page stack"}
+{"level":30,"time":"2026-03-09T03:07:29.223Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-03-09T03:07:29.231Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.231Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-03-09T03:07:29.260Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-03-09T03:07:29.422Z","pid":25820,"hostname":"DESKTOP-TI26178","msg":"End of node method closeAllBrowsers"}
